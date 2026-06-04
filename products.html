@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>المنتجات</title>
+
+    <style>
+        body {
+            background: #111;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .item {
+            background: #1c1c1c;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid gold;
+        }
+
+        .desc {
+            margin-top: 10px;
+            color: #ccc;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 20px 10px;
+            border-radius: 6px;
+            background: gold;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding: 15px;
+            border-top: 2px solid gold;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1 style="color:gold;">منتجاتنا</h1>
+
+<div class="grid">
+
+    <div class="item">
+        <img src="/static/images/1.jpg">
+        <div class="desc">سجاد فاخر مودرن</div>
+    </div>
+
+    <div class="item">
+        <img src="/static/images/2.jpg">
+        <div class="desc">سجاد كلاسيك شرقي</div>
+    </div>
+
+    <div class="item">
+        <img src="/static/images/3.jpg">
+        <div class="desc">سجاد عالي الجودة</div>
+    </div>
+
+    <div class="item">
+        <img src="/static/images/4.jpg">
+        <div class="desc">تصميم أنيق</div>
+    </div>
+
+    <div class="item">
+        <img src="/static/images/5.jpg">
+        <div class="desc">سجاد فاخر للفلل</div>
+    </div>
+
+    <div class="item">
+        <img src="/static/images/6.jpg">
+        <div class="desc">جودة عالية جدًا</div>
+    </div>
+
+</div>
+
+<!-- زر الرجوع -->
+<a href="/">
+    <button class="btn">رجوع للصفحة الرئيسية ⬅</button>
+</a>
+
+<!-- الفوتر -->
+<div class="footer">
+    <hr style="width:50%; border:1px solid gold;">
+
+    <p>شكراً لزيارة موقعنا ❤️</p>
+</div>
+
+</body>
+</html>
